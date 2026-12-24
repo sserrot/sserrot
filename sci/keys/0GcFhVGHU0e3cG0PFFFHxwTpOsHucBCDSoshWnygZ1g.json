@@ -1,0 +1,1 @@
+{"schema":"sci-key-claim/0.1","public_key":{"kty":"OKP","crv":"Ed25519","x":"0GcFhVGHU0e3cG0PFFFHxwTpOsHucBCDSoshWnygZ1g"},"account":{"type":"github","id":"sserrot"},"expires":"2027-03-24T00:49:29Z","name":"sserrot"}
